@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>2027: The Year I Get My Life Together</title>
+<meta name="claude:search" content="A personal 2027 planner with seven tabs: overview with an editable Wheel of Life, goals with custom widgets, 12-week planner, daily checklist, habit trackers, progress charts and weekly reviews. Styled like an editorial journal with a sunrise mountain path. Similar to a 12 Week Year planner or bullet journal.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="icon-192.png"><meta name="theme-color" content="#5B3E8F"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="2027"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%235B3E8F'/%3E%3Ccircle cx='42' cy='26' r='9' fill='%23F07A3E'/%3E%3Cpath d='M6 56L26 22l12 20 8-10 12 24z' fill='%23FFD9C2'/%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F6EEE4;--card:#FFFAF4;--ink:#2A2036;--mut:#76687F;--line:#E4D6C6;--vio:#5B3E8F;--pe:#FFD9C2;--sun:#F07A3E;--ok:#3F8A62;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#171220;--card:#221A2E;--ink:#F3E9F0;--mut:#B3A6BE;--line:#3A2F4A;--vio:#B79CF0;--pe:#3B2638;--sun:#FF9A62;--ok:#6FC49A}}
+:root[data-theme="dark"]{--bg:#171220;--card:#221A2E;--ink:#F3E9F0;--mut:#B3A6BE;--line:#3A2F4A;--vio:#B79CF0;--pe:#3B2638;--sun:#FF9A62;--ok:#6FC49A}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 'DM Sans',system-ui,sans-serif}
+h1,h2,h3,.ser{font-family:Fraunces,Georgia,serif;font-weight:400;margin:0}
+main{max-width:720px;margin:0 auto;padding:8px 16px 110px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);display:flex;justify-content:space-between;align-items:center;padding:10px 16px;border-bottom:1px solid var(--line)}
+header button{background:none;border:1px solid var(--line);color:var(--ink);border-radius:20px;padding:6px 14px;font:inherit;cursor:pointer}
+nav{position:fixed;left:0;right:0;bottom:0;z-index:6;background:var(--card);border-top:1px solid var(--line);display:flex;padding:6px 4px calc(6px + env(safe-area-inset-bottom,0px))}
+nav button{flex:1;min-width:0;background:none;border:0;color:var(--mut);font:inherit;font-size:11px;padding:6px 0;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:2px;min-height:48px}
+nav button svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;transition:transform .25s}
+nav button.on{color:var(--vio);font-weight:500}nav button.on svg{transform:translateY(-2px);stroke:var(--sun)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin:14px 0}
+.hero{border-radius:20px;overflow:hidden;background:var(--pe);position:relative;margin:8px 0}
+.hero div{padding:16px 16px 56px;position:relative;z-index:1}.hero svg{position:absolute;bottom:0;left:0;width:100%}
+.hero h1{font-size:26px;line-height:1.15;font-style:italic}
+.sm{font-size:13px;color:var(--mut)}.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.sp{justify-content:space-between}
+.tr{height:8px;background:var(--line);border-radius:4px;overflow:hidden}.tr i{display:block;height:100%;background:linear-gradient(90deg,var(--vio),var(--sun));border-radius:4px;transition:width .8s cubic-bezier(.2,.8,.2,1)}
+input,textarea,select{font:inherit;color:var(--ink);background:transparent;border:0;border-bottom:1px solid var(--line);padding:6px 2px;width:100%;border-radius:0}
+textarea{border:1px solid var(--line);border-radius:8px;padding:8px;min-height:70px}input:focus,textarea:focus,select:focus,button:focus-visible{outline:2px solid var(--vio);outline-offset:2px}
+input[type=number]{width:70px}input[type=range]{border:0;accent-color:var(--sun)}
+.b{background:var(--vio);color:#fff;border:0;border-radius:20px;padding:8px 16px;font:inherit;cursor:pointer}
+:root[data-theme="dark"] .b{color:#171220}.g{background:none;border:1px solid var(--line);color:var(--ink);border-radius:20px;padding:6px 12px;font:inherit;cursor:pointer}
+.g.on{background:var(--vio);color:#fff;border-color:var(--vio)}
+.ck{flex:none;width:32px;height:32px;border-radius:50%;border:2px solid var(--vio);background:none;cursor:pointer;color:#fff;font-size:14px;line-height:1;padding:0}.ck.on{background:var(--ok);border-color:var(--ok)}
+.tk{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line)}.tk.done .t{text-decoration:line-through;color:var(--mut)}
+.chip{font-size:12px;background:var(--pe);color:var(--ink);border-radius:10px;padding:2px 8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}.sec{animation:in .5s ease both}@keyframes in{from{opacity:0;transform:translateY(6px)}}
+h2{font-size:22px;margin:22px 0 4px}h3{font-size:17px}.x{background:none;border:0;color:var(--mut);cursor:pointer;font-size:18px}
+.dot{width:9px;height:9px;border-radius:50%;display:inline-block;margin-right:6px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<header><span class="ser" style="font-size:20px;font-style:italic">2027</span><button data-a="theme" id="th" aria-label="Switch light or dark mode"></button></header><main id="m"></main><nav id="nav" aria-label="Sections"></nav>
+<script>
+const K='plan2027v1',AC=['#E0553B','#7E57C2','#3F8A9E','#F07A3E','#3F8A62','#D4537E','#E0A12B','#6D6D8A'];
+const DN=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'],TABS=['Overview','My Goals','Planner','Today','Habits','Progress','Reflect'];
+const START=new Date(2027,0,4),NOW=new Date();NOW.setHours(0,0,0,0);
+const ymd=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const addD=(d,n)=>{const x=new Date(d);x.setDate(x.getDate()+n);return x},wd=d=>(d.getDay()+6)%7;
+const fd=d=>d.toLocaleDateString('en-GB',{day:'numeric',month:'short'});
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const pc=x=>Math.round(x*100);
+const seed=()=>({
+areas:[['Health',2],['Mind',3],['Academics',5],['Career',6],['Money',4],['Family',5],['Fun',3],['Routine',3]].map(a=>({n:a[0],v:a[1],s:a[1]})),
+prio:['Health and energy: move daily, eat regularly, follow the doctor-guided plan','Analog and academics: one strong base for GATE, CGPA, project and paper','Mind and discipline: keep small promises to rebuild self-trust'],
+goals:[
+{id:'g1',a:0,t:'Lose 20 kg (doctor-guided)',k:'bar',c:0,x:20,u:'kg'},
+{id:'g2',a:0,t:'Move 5 days a week',k:'ring',h:'h1'},
+{id:'g3',a:0,t:'Sleep 7.5 hours a night',k:'gauge',c:6,x:7.5,u:'h'},
+{id:'g4',a:0,t:'See a doctor about the fever',k:'steps',st:['Book the visit','Attend and ask about exercise and diet','Follow the plan for 4 weeks']},
+{id:'g5',a:2,t:'Analog mastery',k:'steps',st:['Circuits and diodes','BJT','MOSFET','Amplifiers','Op-amps','Mini project built','Paper submitted']},
+{id:'g6',a:2,t:'6th sem CGPA (set your target)',k:'bar',c:0,x:8.5,u:'CGPA'},
+{id:'g7',a:3,t:'GATE 2028 batch coverage',k:'bar',c:0,x:100,u:'%'},
+{id:'g8',a:3,t:'TI internship to PPO',k:'steps',st:['Start the internship','Mid-point review','Final presentation','PPO conversation']},
+{id:'g9',a:2,t:'dMAT 2028',k:'steps',st:['Check each university\'s requirement','Learn the format','First practice set','Full mock']},
+{id:'g10',a:3,t:'IELTS (target Oct to Nov 2027)',k:'steps',st:['Diagnostic test','Pick a test date','Practise all 4 skills','Sit the exam','Score received']},
+{id:'g11',a:3,t:'Germany shortlist and SOP',k:'steps',st:['List 10 universities','Check CGPA and language rules','Look into APS','SOP draft 1','SOP final']},
+{id:'g12',a:1,t:'Journal 5 minutes, 6 nights a week',k:'ring',h:'h2'},
+{id:'g13',a:4,t:'Gift fund for parents and brother',k:'bar',c:0,x:20000,u:'₹'},
+{id:'g14',a:5,t:'Call home weekly',k:'ring',h:'h8'},
+{id:'g15',a:6,t:'One joyful break a week',k:'ring',h:'h7'}],
+T:[
+{id:'t1',t:'GATE batch: lecture + 10 questions',l:'5 questions',g:'g7',d:[0,1,2,3,4,5,6]},
+{id:'t2',t:'Analog: one concept + problems (60 to 90 min)',l:'Solve 1 problem',g:'g5',d:[0,1,2,3,4],h:'h4'},
+{id:'t3',t:'College: assignment or revision (30 to 45 min)',l:'Review one page',g:'g6',d:[0,1,2,3,4,5]},
+{id:'t4',t:'Move 20 to 30 min (walk, or strength if cleared)',l:'Stretch 5 min, or rest',g:'g2',d:[0,1,3,4,5],h:'h1'},
+{id:'t5',t:'Journal 5 minutes',l:'Write one line',g:'g12',d:[0,1,2,3,4,5,6],h:'h2'},
+{id:'t6',t:'dMAT light practice (20 min)',l:'One practice set',g:'g9',d:[2,5]},
+{id:'t7',t:'Weekly review (30 min)',l:'Pick next week\'s one priority',g:'g12',d:[6]},
+{id:'t8',t:'Log spending and savings (5 min)',l:'Check balance only',g:'g13',d:[6]},
+{id:'t9',t:'Call home',l:'Send a voice note',g:'g14',d:[5],h:'h8'}],
+once:[{id:'o1',t:'Book a doctor visit about the fever',g:'g4',x:0},{id:'o2',t:'Confirm GATE 2028 batch enrolment',g:'g7',x:0},{id:'o3',t:'Set the gift fund target',g:'g13',x:0}],
+hab:[{id:'h1',n:'Move 20 min',w:5},{id:'h2',n:'Journal 5 min',w:6},{id:'h3',n:'Meals on time',w:6},{id:'h4',n:'Analog session',w:5},{id:'h5',n:'Lights out by 11',w:6},{id:'h6',n:'GATE session',w:6},{id:'h7',n:'Joy break',w:3},{id:'h8',n:'Call home',w:1}],
+hl:{},done:{},rev:{},
+cy:[['Cycle 1','4 Jan to 28 Mar','Foundation','Stable routine, analog basics, doctor-guided plan'],['Cycle 2','5 Apr to 27 Jun','Exams and internship','Strong 6th sem finish, strong TI start'],['Cycle 3','5 Jul to 26 Sep','Build','PPO push, working project, 7th sem'],['Cycle 4','4 Oct to 26 Dec','Show your work','Paper submitted, IELTS taken, SOP draft']].map(c=>({n:c[0],r:c[1],f:c[2],e:c[3]})),
+kd:['TI internship starts (May to Jul, confirm date)','IELTS window: Oct to Nov','Germany shortlist ready: Oct','dMAT 2028 (check dates)','GATE 2028 (February, check dates)'],
+mo:[['January','Doctor visit, regular meals, short walks if cleared','Revise circuits, diodes, BJT','Start a 5-minute nightly journal'],['February','Walking and a steady bedtime','MOSFETs and amplifiers','Notice overthinking, pick one next action'],['March','Add strength work if cleared','Op-amps, choose a project','Review what builds your confidence']].map(m=>({m:m[0],h:m[1],a:m[2],k:m[3]})),
+ui:{tab:0,pv:0,low:0,rw:0,theme:''}});
+let S;try{S=JSON.parse(localStorage.getItem(K))}catch(e){}
+if(!S||!S.areas)S=seed();
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}};
+const $=s=>document.querySelector(s);
+const hd=(id,d)=>!!(S.hl[id]&&S.hl[id][ymd(d)]);
+const monday=()=>addD(NOW,-wd(NOW)),wdays=()=>[...Array(7)].map((_,i)=>addD(monday(),i));
+const hweek=id=>wdays().filter(d=>d<=NOW&&hd(id,d)).length;
+const tasksOn=d=>S.T.filter(t=>t.d.includes(wd(d)));
+const isd=(d,id)=>!!(S.done[ymd(d)]&&S.done[ymd(d)][id]);
+const ds=d=>{const a=tasksOn(d);return[a.filter(t=>isd(d,t.id)).length,a.length]};
+function sc(from,n){let a=0,b=0;for(let i=0;i<n;i++){const d=addD(from,i);if(d>NOW)break;const r=ds(d);a+=r[0];b+=r[1]}return b?a/b:0}
+const wsc=n=>{const s=addD(START,(n-1)*7);return s>NOW?null:sc(s,7)};
+const curW=()=>sc(monday(),7);
+const streak=id=>{let n=0,d=hd(id,NOW)?NOW:addD(NOW,-1);while(hd(id,d)){n++;d=addD(d,-1)}return n};
+const gp=g=>g.k==='ring'?Math.min(1,hweek(g.h)/(S.hab.find(h=>h.id===g.h)||{w:1}).w):g.k==='steps'?g.st.filter((_,i)=>g.sd&&g.sd[i]).length/g.st.length:Math.min(1,(g.c||0)/(g.x||1));
+const gname=id=>{const g=S.goals.find(x=>x.id===id);return g?g.t:''};
+const ringS=(p,l,s)=>{const r=s/2-6,C=2*Math.PI*r;return`<svg width="${s}" height="${s}" viewBox="0 0 ${s} ${s}" role="img" aria-label="${l}"><circle cx="${s/2}" cy="${s/2}" r="${r}" fill="none" stroke="var(--line)" stroke-width="6"/><circle cx="${s/2}" cy="${s/2}" r="${r}" fill="none" stroke="var(--sun)" stroke-width="6" stroke-linecap="round" stroke-dasharray="${C}" stroke-dashoffset="${C*(1-p)}" transform="rotate(-90 ${s/2} ${s/2})" style="transition:stroke-dashoffset .8s"/><text x="50%" y="53%" text-anchor="middle" dominant-baseline="middle" font-family="Fraunces,Georgia,serif" font-size="${s/4}" fill="var(--ink)">${pc(p)}%</text></svg>`};
+const heroSvg=`<svg viewBox="0 0 400 90" preserveAspectRatio="none" aria-hidden="true" height="90"><circle cx="320" cy="40" r="26" fill="#F07A3E" opacity=".85"/><path d="M0 90V60L70 25 120 55 190 15 260 62 330 40 400 70V90Z" fill="#8B6FC0" opacity=".7"/><path d="M0 90V72L90 50 170 70 250 48 330 68 400 55V90Z" fill="#5B3E8F"/><path d="M40 90Q120 62 190 66T330 52" stroke="#FFD9C2" stroke-width="2" stroke-dasharray="5 5" fill="none"/></svg>`;
+function radar(){const c=150,cy=140,R=85,n=8,pt=(i,v)=>{const a=-Math.PI/2+i*2*Math.PI/n;return[c+R*v/10*Math.cos(a),cy+R*v/10*Math.sin(a)]};
+const poly=k=>S.areas.map((a,i)=>pt(i,a[k]).map(x=>x.toFixed(1)).join(',')).join(' ');
+return`<svg viewBox="0 0 300 280" width="100%" role="img" aria-label="Wheel of Life radar chart">${[2,4,6,8,10].map(v=>`<polygon points="${S.areas.map((_,i)=>pt(i,v).map(x=>x.toFixed(1)).join(',')).join(' ')}" fill="none" stroke="var(--line)"/>`).join('')}${S.areas.map((a,i)=>{const p=pt(i,12.6);return`<text x="${p[0].toFixed(1)}" y="${p[1].toFixed(1)}" text-anchor="middle" dominant-baseline="middle" font-size="11" fill="var(--mut)">${a.n}</text>`}).join('')}<polygon points="${poly('s')}" fill="none" stroke="var(--mut)" stroke-dasharray="4 3"/><polygon points="${poly('v')}" fill="var(--sun)" fill-opacity=".3" stroke="var(--sun)" stroke-width="2"/></svg>`}
+function overview(){const w=Math.floor((NOW-START)/6048e5)+1,dd=Math.ceil((START-NOW)/864e5),dn=Math.floor((NOW-START)/864e5)+1;
+const st=dd>0?`Starts in ${dd} day${dd>1?'s':''}: set up the doctor visit, your batch and your routine`:`Day ${dn} of the journey, week ${w}`;
+const t=ds(NOW),up=tasksOn(NOW).filter(x=>!isd(NOW,x.id)).slice(0,3),best=S.hab.reduce((m,h)=>Math.max(m,streak(h.id)),0);
+return`<div class="hero"><div><div class="sm">2027 · Cycle 1: Foundation</div><h1 class="ser">The year I get my life together</h1><p style="margin:8px 0 0">${st}</p></div>${heroSvg}</div>
+<div class="grid"><div class="card row" style="margin:0">${ringS(curW(),'Week score',64)}<div><b>This week</b><div class="sm">tasks done, target 85%</div></div></div>
+<div class="card" style="margin:0"><b class="ser" style="font-size:26px">${t[0]}/${t[1]}</b><div class="sm">tasks done today</div></div>
+<div class="card" style="margin:0"><b class="ser" style="font-size:26px">${best}</b><div class="sm">day best habit streak</div></div></div>
+<h2>My top 3</h2>${S.prio.map((p,i)=>`<div class="row" style="flex-wrap:nowrap"><span class="ser" style="font-size:24px;color:var(--sun)">${i+1}</span><input aria-label="Priority ${i+1}" value="${esc(p)}" data-c="prio.${i}"></div>`).join('')}
+<h2>Wheel of Life</h2><div class="sm">Solid is now, dashed is where you started. Drag to rescore.</div><div class="card">${radar()}
+${S.areas.map((a,i)=>`<div class="row" style="flex-wrap:nowrap"><span style="width:84px"><i class="dot" style="background:${AC[i]}"></i>${a.n}</span><input type="range" min="1" max="10" value="${a.v}" data-c="areas.${i}.v" data-n data-r aria-label="${a.n} score"><b style="width:20px">${a.v}</b></div>`).join('')}</div>
+<h2>Up next today</h2><div class="card">${up.length?up.map(x=>`<div class="tk"><div><div>${esc(x.t)}</div><span class="chip">${esc(gname(x.g))}</span></div></div>`).join(''):'<span class="sm">Everything scheduled is done. Rest counts too.</span>'}<button class="g" style="margin-top:10px" data-a="tab" data-i="3">Open Today</button></div><div class="card sm"><b>Install on your phone.</b> In Chrome, tap the ⋮ menu, then Add to Home screen or Install app. Your data stays on that device.</div>`}
+function widget(g){const p=gp(g);let h='';
+if(g.k==='bar'){const seg=g.u==='₹';h=seg?`<div class="row" style="gap:3px;flex-wrap:nowrap">${[...Array(10)].map((_,i)=>`<i style="flex:1;height:18px;border-radius:3px;background:${i<p*10?'var(--sun)':'var(--line)'}"></i>`).join('')}</div>`:`<div class="tr"><i style="width:${pc(p)}%"></i></div>`;
+h+=`<div class="row" style="margin-top:6px"><input type="number" step="any" value="${g.c}" data-c="goals.${S.goals.indexOf(g)}.c" data-n data-r aria-label="Current"> <span class="sm">of</span><input type="number" step="any" value="${g.x}" data-c="goals.${S.goals.indexOf(g)}.x" data-n data-r aria-label="Target"><span class="sm">${g.u}</span></div>`}
+if(g.k==='gauge'){const L=Math.PI*60;h=`<svg viewBox="0 0 140 84" width="160" role="img" aria-label="Gauge ${pc(p)}%"><path d="M10 74A60 60 0 0 1 130 74" fill="none" stroke="var(--line)" stroke-width="10" stroke-linecap="round"/><path d="M10 74A60 60 0 0 1 130 74" fill="none" stroke="var(--vio)" stroke-width="10" stroke-linecap="round" stroke-dasharray="${L}" stroke-dashoffset="${L*(1-p)}" style="transition:stroke-dashoffset .8s"/><text x="70" y="68" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-size="20" fill="var(--ink)">${g.c}${g.u}</text></svg><div class="row"><input type="number" step="0.5" value="${g.c}" data-c="goals.${S.goals.indexOf(g)}.c" data-n data-r aria-label="Hours slept"><span class="sm">avg hours, goal ${g.x}</span></div>`}
+if(g.k==='ring')h=`<div class="row">${ringS(p,'Week progress',64)}<span class="sm">${hweek(g.h)} this week, goal ${(S.hab.find(x=>x.id===g.h)||{w:0}).w}. Fills from Habits.</span></div>`;
+if(g.k==='steps'){const i0=S.goals.indexOf(g);h=g.st.map((s,i)=>`<div class="row" style="flex-wrap:nowrap;padding:2px 0"><button class="ck ${g.sd&&g.sd[i]?'on':''}" data-a="step" data-g="${i0}" data-i="${i}" aria-label="Toggle step">${g.sd&&g.sd[i]?'✓':''}</button><input value="${esc(s)}" data-c="goals.${i0}.st.${i}"></div>`).join('')}
+const nt=S.T.filter(t=>t.g===g.id).length;
+return`<div class="card"><div class="row sp"><h3>${esc(g.t)}</h3><button class="x" data-a="delg" data-i="${S.goals.indexOf(g)}" aria-label="Delete goal">${g.confirm?'Tap again to delete':'×'}</button></div>${h}<div class="sm" style="margin-top:6px">${nt?nt+' daily task'+(nt>1?'s':'')+' linked':'No linked tasks'}</div></div>`}
+function goals(){return`<h2>My goals</h2><div class="sm">Everything is editable. Linked tasks appear on Today.</div>`+S.areas.map((a,i)=>{const gs=S.goals.filter(g=>g.a===i);return gs.length?`<h3 style="margin-top:22px"><i class="dot" style="background:${AC[i]}"></i>${a.n}</h3>`+gs.map(widget).join(''):''}).join('')+`<div class="card"><h3>Add a goal</h3><div class="row"><select id="ga" style="width:auto">${S.areas.map((a,i)=>`<option value="${i}">${a.n}</option>`).join('')}</select><input id="gt" placeholder="Read 12 books" aria-label="Goal"><input id="gx" type="number" placeholder="12" aria-label="Target"><button class="b" data-a="addg">Add goal</button></div></div>`}
+function planner(){const v=S.ui.pv,w=monday(),lbl=['Year','Month','Week','12 weeks'];let h=`<h2>Planner</h2><div class="row" style="margin:8px 0">${lbl.map((l,i)=>`<button class="g ${v===i?'on':''}" data-a="pv" data-i="${i}">${l}</button>`).join('')}</div>`;
+if(v===0)h+=S.cy.map((c,i)=>`<div class="card"><div class="row sp"><h3>${c.n}: ${esc(c.f)}</h3><span class="sm">${c.r}</span></div><input value="${esc(c.e)}" data-c="cy.${i}.e" aria-label="Finish line"></div>`).join('')+`<div class="card"><h3>Key dates</h3>${S.kd.map((k,i)=>`<input value="${esc(k)}" data-c="kd.${i}" aria-label="Key date">`).join('')}</div>`;
+if(v===1)h+=`<div class="sm">Cycle 1 monthly milestones</div>`+S.mo.map((m,i)=>`<div class="card"><h3>${m.m}</h3>${[['h','Health'],['a','Analog'],['k','Mind']].map(f=>`<div class="sm">${f[1]}</div><input value="${esc(m[f[0]])}" data-c="mo.${i}.${f[0]}">`).join('')}</div>`).join('');
+if(v===2){const ds7=wdays();h+=`<div class="sm">Week of ${fd(w)}. Edit tasks and low-energy versions here; they feed Today.</div>`+S.T.map((t,i)=>{const sch=ds7.filter(d=>t.d.includes(wd(d))),dn=sch.filter(d=>isd(d,t.id)).length;return`<div class="card"><input value="${esc(t.t)}" data-c="T.${i}.t" aria-label="Task"><div class="row" style="margin-top:4px"><span class="sm">Low energy:</span><input value="${esc(t.l)}" data-c="T.${i}.l" aria-label="Low-energy version"></div><div class="row sp" style="margin-top:6px"><span class="sm">${t.d.map(d=>DN[d]).join(' ')}</span><span class="chip">${dn}/${sch.length} done</span></div><div class="tr" style="margin-top:6px"><i style="width:${sch.length?pc(dn/sch.length):0}%"></i></div></div>`}).join('')}
+if(v===3)h+=`<div class="grid">${[...Array(12)].map((_,i)=>{const s=wsc(i+1),a=addD(START,i*7);return`<button class="card" style="margin:0;text-align:left;cursor:pointer;font:inherit;color:inherit" data-a="rw" data-i="${i}"><b class="ser">Week ${i+1}</b><div class="sm">${fd(a)} to ${fd(addD(a,6))}</div><div class="tr" style="margin-top:6px"><i style="width:${s==null?0:pc(s)}%"></i></div><div class="sm">${s==null?'Not started':pc(s)+'%'}</div></button>`}).join('')}</div>`;
+return h}
+function today(){const d=NOW,ts=tasksOn(d),r=ds(d),lo=S.ui.low;
+return`<h2>Today</h2><div class="sm">${d.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'})}</div>${START>d?`<div class="card sm">The plan starts Mon 4 Jan. Tick these off early to build momentum.</div>`:''}
+<div class="row sp" style="margin:10px 0"><div class="row">${ringS(r[1]?r[0]/r[1]:0,'Today',64)}<span class="sm">${r[0]} of ${r[1]} done</span></div><button class="g ${lo?'on':''}" data-a="low" aria-pressed="${!!lo}">Low-energy day</button></div>
+<div class="card">${ts.map(t=>{const o=isd(d,t.id);return`<div class="tk ${o?'done':''}"><button class="ck ${o?'on':''}" data-a="tog" data-id="${t.id}" aria-label="Toggle">${o?'✓':''}</button><div><div class="t">${esc(lo?t.l:t.t)}</div><span class="chip">${esc(gname(t.g))}</span></div></div>`}).join('')||'<span class="sm">Nothing scheduled. Enjoy the rest.</span>'}</div>
+<h3>One-off to-dos</h3><div class="card">${S.once.map((o,i)=>`<div class="tk ${o.x?'done':''}"><button class="ck ${o.x?'on':''}" data-a="to" data-i="${i}" aria-label="Toggle">${o.x?'✓':''}</button><div style="flex:1"><div class="t">${esc(o.t)}</div>${o.g?`<span class="chip">${esc(gname(o.g))}</span>`:''}</div><button class="x" data-a="dto" data-i="${i}" aria-label="Delete">×</button></div>`).join('')}<div class="row" style="margin-top:10px"><input id="nt" placeholder="Email the professor about the project" aria-label="New to-do"><button class="b" data-a="addo">Add to-do</button></div></div>`}
+function habits(){const dd=wdays();return`<h2>Habits</h2><div class="sm">Tap a day to mark it. Move and Journal also tick when you finish those tasks on Today.</div>`+S.hab.map(h=>`<div class="card"><div class="row sp"><h3>${esc(h.n)}</h3><span class="chip">${streak(h.id)} day streak</span></div><div class="row" style="justify-content:space-between;margin:10px 0">${dd.map(d=>`<div style="text-align:center"><div class="sm">${DN[wd(d)]}</div><button class="ck ${hd(h.id,d)?'on':''}" ${d>NOW?'disabled style="opacity:.35"':''} data-a="hab" data-id="${h.id}" data-d="${ymd(d)}" aria-label="${h.n} ${DN[wd(d)]}">${hd(h.id,d)?'✓':''}</button></div>`).join('')}</div><div class="row sp"><span class="sm">${hweek(h.id)} of ${h.w} this week</span><div class="tr" style="width:50%"><i style="width:${pc(Math.min(1,hweek(h.id)/h.w))}%"></i></div></div></div>`).join('')}
+function progress(){const cs=[...Array(12)].map((_,i)=>wsc(i+1));
+const bars=cs.map((s,i)=>{const h=s==null?4:Math.max(4,s*90);return`<rect x="${12+i*27}" y="${110-h}" width="20" height="${h}" rx="3" fill="${s==null?'var(--line)':'var(--vio)'}"/><text x="${22+i*27}" y="126" text-anchor="middle" font-size="10" fill="var(--mut)">${i+1}</text>`}).join('');
+return`<h2>Progress</h2><div class="card"><h3>Execution score by week</h3><svg viewBox="0 0 340 134" width="100%" role="img" aria-label="Weekly execution score chart">${bars}<line x1="0" x2="340" y1="${110-76.5}" y2="${110-76.5}" stroke="var(--sun)" stroke-dasharray="4 3"/><text x="338" y="${110-80}" text-anchor="end" font-size="10" fill="var(--sun)">85% target</text></svg><div class="sm">Bars fill in as weeks begin on 4 Jan. This week so far: ${pc(curW())}%.</div></div>
+<div class="card"><h3>Habit consistency this week</h3>${S.hab.map(h=>`<div class="row sp" style="margin:6px 0"><span style="width:130px">${esc(h.n)}</span><div class="tr" style="flex:1"><i style="width:${pc(Math.min(1,hweek(h.id)/h.w))}%"></i></div></div>`).join('')}</div>
+<div class="card"><h3>Goal progress</h3>${S.goals.map(g=>`<div class="row sp" style="margin:6px 0"><span style="flex:1">${esc(g.t)}</span><span class="chip">${pc(gp(g))}%</span></div>`).join('')}</div>`}
+function reflect(){const n=S.ui.rw+1,k='w'+n,a=addD(START,S.ui.rw*7),r=S.rev[k]||{},s=wsc(n);
+const f=(p,l,key)=>`<div class="sm" style="margin-top:10px">${l}</div><textarea data-c="rev.${p}.${key}" aria-label="${l}">${esc((S.rev[p]||{})[key])}</textarea>`;
+return`<h2>Reflect</h2><div class="card"><div class="row sp"><button class="g" data-a="rwk" data-i="-1" aria-label="Previous week">←</button><div style="text-align:center"><h3>Week ${n} review</h3><div class="sm">${fd(a)} to ${fd(addD(a,6))} · score ${s==null?'not started':pc(s)+'%'}</div></div><button class="g" data-a="rwk" data-i="1" aria-label="Next week">→</button></div>
+${f(k,'What went well?','w')}${f(k,'What got in the way?','c')}${f(k,'What will I change next week?','n')}<div class="sm" style="margin-top:10px">Energy this week: ${r.e||3}/5</div><input type="range" min="1" max="5" value="${r.e||3}" data-c="rev.${k}.e" data-n data-r aria-label="Energy"></div>
+<div class="card"><h3>12-week review</h3><div class="sm">Average score so far: ${pc(cs12())}%. Do this in week 12 or 13.</div>${f('c1','Biggest wins this cycle','w')}${f('c1','What I would do differently','c')}${f('c1','Focus for the next cycle','n')}</div>`}
+const cs12=()=>{const a=[...Array(12)].map((_,i)=>wsc(i+1)).filter(x=>x!=null);return a.length?a.reduce((x,y)=>x+y,0)/a.length:0};
+const BL=['Home','Goals','Plan','Today','Habits','Stats','Reflect'],IC=['<circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2"/>','<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/>','<rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/>','<path d="M5 12l4 4 10-10"/>','<path d="M12 3c3 4 6 6 6 10a6 6 0 0 1-12 0c0-2 1-3 2-4 0 2 1 3 2 3 0-4 0-6 2-9z"/>','<path d="M5 20V10M12 20V4M19 20v-7"/>','<path d="M5 19l1-4 9-9 3 3-9 9zM14 7l3 3"/>'];
+const V=[overview,goals,planner,today,habits,progress,reflect];
+function render(){const th=S.ui.theme;if(th)document.documentElement.dataset.theme=th;else delete document.documentElement.dataset.theme;
+$('#th').textContent=th==='dark'?'Light mode':'Dark mode';$('#nav').innerHTML=TABS.map((t,i)=>`<button class="${S.ui.tab===i?'on':''}" data-a="tab" data-i="${i}" aria-label="${t}"><svg viewBox="0 0 24 24" aria-hidden="true">${IC[i]}</svg>${BL[i]}</button>`).join('');
+$('#m').innerHTML=`<div class="sec">${V[S.ui.tab]()}</div>`}
+function set(p,v){const a=p.split('.');let o=S;for(let i=0;i<a.length-1;i++){if(o[a[i]]==null)o[a[i]]={};o=o[a[i]]}o[a[a.length-1]]=v}
+const tog=(o,k)=>{o[k]=!o[k]};
+const act={tab:d=>S.ui.tab=+d.i,pv:d=>S.ui.pv=+d.i,low:()=>tog(S.ui,'low'),theme:()=>S.ui.theme=S.ui.theme==='dark'?'light':'dark',
+tog:d=>{const k=ymd(NOW);S.done[k]=S.done[k]||{};tog(S.done[k],d.id);const t=S.T.find(x=>x.id===d.id);if(t&&t.h){S.hl[t.h]=S.hl[t.h]||{};S.hl[t.h][k]=S.done[k][d.id]?1:0}},
+hab:d=>{S.hl[d.id]=S.hl[d.id]||{};S.hl[d.id][d.d]=S.hl[d.id][d.d]?0:1},
+step:d=>{const g=S.goals[+d.g];g.sd=g.sd||{};tog(g.sd,+d.i)},
+to:d=>S.once[+d.i].x=S.once[+d.i].x?0:1,dto:d=>S.once.splice(+d.i,1),
+addo:()=>{const v=$('#nt').value.trim();if(v)S.once.push({id:'o'+Date.now(),t:v,g:'',x:0})},
+addg:()=>{const t=$('#gt').value.trim();if(t)S.goals.push({id:'g'+Date.now(),a:+$('#ga').value,t,k:'bar',c:0,x:parseFloat($('#gx').value)||10,u:''})},
+delg:d=>{if(S.goals[+d.i].confirm){S.goals.splice(+d.i,1)}else{S.goals[+d.i].confirm=1}},
+rw:d=>{S.ui.rw=+d.i;S.ui.tab=6},rwk:d=>S.ui.rw=Math.max(0,Math.min(11,S.ui.rw+ +d.i))};
+document.addEventListener('click',e=>{const a=e.target.closest('[data-a]');if(!a||a.disabled)return;act[a.dataset.a](a.dataset);save();render();if(a.dataset.a==='tab')window.scrollTo(0,0)});
+document.addEventListener('change',e=>{const c=e.target.dataset.c;if(!c)return;let v=e.target.value;if(e.target.dataset.n!=null)v=parseFloat(v)||0;set(c,v);save();if(e.target.dataset.r!=null)render()});
+render();
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+</script></body></html>
